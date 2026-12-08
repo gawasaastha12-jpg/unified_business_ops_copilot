@@ -2,8 +2,6 @@
 
 **One AI pipeline that routes and connects customer care, social media, finance, and management — so nothing falls through the cracks.**
 
-Built solo (backend, agents, resilience layer) with a teammate on frontend, in a 2-day hackathon sprint.
-
 ---
 
 ## The Problem
